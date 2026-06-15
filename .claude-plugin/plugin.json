@@ -4,5 +4,24 @@
   "description": "Finance and accounting skills for Round Treasury.",
   "author": {
     "name": "Round Financial Limited"
-  }
+  },
+  "category": "finance",
+  "source": {
+    "source": "git-subdir",
+    "url": "https://github.com/round-cash/round-ai-plugin.git",
+    "path": ".",
+    "ref": "main"
+  },
+  "strict": false,
+  "skills": [
+    "./cash-report",
+    "./upcoming-outgoings-coverage",
+    "./idle-cash",
+    "./cfo-brief",
+    "./investor-vitals",
+    "./supplier-spend",
+    "./month-end-readiness",
+    "./help"
+  ],
+  "homepage": "https://www.roundtreasury.com"
 }
