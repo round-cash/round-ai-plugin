@@ -1,0 +1,6 @@
+{
+  "Round Treasury": {
+    "type": "http",
+    "url": "https://mcp.roundtreasury.com/mcp"
+  }
+}
